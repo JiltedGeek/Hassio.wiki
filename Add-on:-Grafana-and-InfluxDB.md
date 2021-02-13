@@ -65,6 +65,7 @@ Choose InfluxDB
 And configure it with these details:
 
 Name: **homeassistant**
+
 URL: **http://a0d7b954-influxdb:8086**
 
 Scroll down and where it says Database, User and Password fill in this:
