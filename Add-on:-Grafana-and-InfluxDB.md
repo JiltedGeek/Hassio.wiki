@@ -27,18 +27,22 @@ You now created a database called homeassistant, and the user homeassistant with
 
 Now Home Assistant needs to be able to use InfluxDB to input all data from your sensors and other devices.
 
-In the menu on the left go to: Visual Studio and add this in the Configurstion.yml file
+In the menu on the left go to: **Visual Studio Code** and add this in the **configuration.yaml** file
 
     influxdb:
       host: a0d7b954-influxdb
       port: 8086
       database: homeassistant
       username: homeassistant
-      password: !secret influxdb_password
+      password: homeassistant
       max_retries: 3
       default_measurement: state
 
+Now go to: **Configuration** -> **Server Control**
 
+Check the configuration file by clicking on the **CONFIGURATION FILE** button
+
+if that is Green/Okay, **restart** Home Assistant
 
 ### Grafana
 
