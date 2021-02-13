@@ -46,11 +46,34 @@ if that is Green/Okay, **restart** Home Assistant
 
 ### Grafana
 
-Via **Supervisor** -> **Add-on store**: Install the plugin: Grafana
+Via **Supervisor** -> **Add-on store**: Install the plugin: **Grafana**
 
-After installing it, go to the **Configuration** tab and 
+After installing it, stay on the **Info** tab and enable: **Show in sidebar**
 
 And click **Start** (still on the Info tab).
+
+Now in the left menu of Home Assistant you will see a new option called: **Grafana**
+
+Click on it.
+
+If you get the error: **502: Bad Gateway** you just have to be a bit more patient, it is still starting up.
+
+Now in Grafana go to the cog wheel/**Configuration** -> **Data Sources** and click **Add Data Source**
+
+Choose InfluxDB
+
+And configure it with these details:
+
+Name: **homeassistant**
+URL: **http://a0d7b954-influxdb:8086**
+
+Scroll down and where it says Database, User and Password fill in this:
+
+**Database:** homeassistant
+**User:** homeassistant
+**Password:** homeassistant
+
+Click **Save & Test** and if all went well, you will get Green text saying: **Data source is working**
 
 
 
