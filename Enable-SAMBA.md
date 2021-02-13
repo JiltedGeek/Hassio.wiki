@@ -1,6 +1,6 @@
 Via **Supervisor** -> **Add-on store**: Install the plugin: **Samba Share**
 
-After installing it, go to the **Configuration** tab and add: username: YOUR USERNAME password: NEW PASSWORD and add your network IP range. For me that is 192.168.1.0/24
+After installing it, go to the **Configuration** tab and add: **username:** YOUR USERNAME **password:** NEW PASSWORD and add your network IP range. For me that is **192.168.1.0/24**
 
     workgroup: WORKGROUP
     username: samba-user
